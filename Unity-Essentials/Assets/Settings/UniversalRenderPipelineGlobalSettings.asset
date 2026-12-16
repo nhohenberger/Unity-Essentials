@@ -81,7 +81,29 @@ MonoBehaviour:
       - rid: 2563060790126706698
       - rid: 2563060790126706699
     m_RuntimeSettings:
-      m_List: []
+      m_List:
+      - rid: 236042254020509697
+      - rid: 236042254020509698
+      - rid: 236042254020509700
+      - rid: 236042254020509701
+      - rid: 236042254020509706
+      - rid: 236042254020509714
+      - rid: 236042254020509715
+      - rid: 236042254020509716
+      - rid: 8026737401110200457
+      - rid: 8026737401110200459
+      - rid: 8026737401110200462
+      - rid: 8026737401110200463
+      - rid: 8026737401170493442
+      - rid: 2873490500805984256
+      - rid: 2732869350685933570
+      - rid: 2563060790126706691
+      - rid: 2563060790126706692
+      - rid: 2563060790126706694
+      - rid: 2563060790126706695
+      - rid: 2563060790126706696
+      - rid: 2563060790126706698
+      - rid: 2563060790126706699
   m_AssetVersion: 14
   m_ObsoleteDefaultVolumeProfile: {fileID: 0}
   m_RenderingLayerNames:
@@ -162,7 +184,7 @@ MonoBehaviour:
       type: {class: URPDefaultVolumeProfileSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 0
-        m_VolumeProfile: {fileID: 11400000, guid: 97ae41e5598224cf29f59eb8f4f7511c, type: 2}
+        m_VolumeProfile: {fileID: 11400000, guid: 7e2a37fb3be9293439cfeb7524e723a3, type: 2}
     - rid: 236042254020509702
       type: {class: URPShaderStrippingSetting, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
